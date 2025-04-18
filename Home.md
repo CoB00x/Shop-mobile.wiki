@@ -8,10 +8,10 @@
 Далее перечислены станицы, на которых вы найдете информацию об использовании различных разделов магазина.
 * [Каталог товаров](https://github.com/CoB00x/Shop-mobile/wiki/Каталог-товаров)
 * [Страница товара](https://github.com/CoB00x/Shop-mobile/wiki/Страница-товара)
-* [Каталог товаров](https://github.com/CoB00x/Shop-mobile/wiki/Каталог-товаров)
-* [Каталог товаров](https://github.com/CoB00x/Shop-mobile/wiki/Каталог-товаров)
-* [Каталог товаров](https://github.com/CoB00x/Shop-mobile/wiki/Каталог-товаров)
-* [Каталог товаров](https://github.com/CoB00x/Shop-mobile/wiki/Каталог-товаров)
+* [Избранное](https://github.com/CoB00x/Shop-mobile/wiki/Избранное)
+* [Корзина](https://github.com/CoB00x/Shop-mobile/wiki/Корзина)
+* [Заказы](https://github.com/CoB00x/Shop-mobile/wiki/Заказы)
+* [Личный кабинет](https://github.com/CoB00x/Shop-mobile/wiki/Личный-кабинет)
 
 ## Команда
 * [CoB00x](https://github.com/CoB00x)
