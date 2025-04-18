@@ -6,7 +6,12 @@
 
 ## Инструкция по использованию приложения
 Далее перечислены станицы, на которых вы найдете информацию об использовании различных разделов магазина.
-* 
+* [Каталог товаров](https://github.com/CoB00x/Shop-mobile/wiki/Каталог-товаров)
+* [Страница товара](https://github.com/CoB00x/Shop-mobile/wiki/Страница-товара)
+* [Каталог товаров](https://github.com/CoB00x/Shop-mobile/wiki/Каталог-товаров)
+* [Каталог товаров](https://github.com/CoB00x/Shop-mobile/wiki/Каталог-товаров)
+* [Каталог товаров](https://github.com/CoB00x/Shop-mobile/wiki/Каталог-товаров)
+* [Каталог товаров](https://github.com/CoB00x/Shop-mobile/wiki/Каталог-товаров)
 
 ## Команда
 * [CoB00x](https://github.com/CoB00x)
